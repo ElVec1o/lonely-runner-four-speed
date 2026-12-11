@@ -91,3 +91,12 @@ The Lean modules, the Rust certificate generators and checkers, and the first dr
 * Fan and Sun, *Amending the lonely runner spectrum conjecture*, Electron. J. Combin. 33 (2026), P1.38; arXiv:2306.10417, Conjecture 4.1.
 * Kravitz, *Barely lonely runners and very lonely runners*, Combinatorial Theory 1 (2021), #P17; arXiv:1912.06034.
 * Related Lean work: Chen, `chlciallo/lean4-lonely-runner` (lonely runner conjecture for three to seven runners), doi:10.5281/zenodo.22851977; Oliner, Zenodo record doi:10.5281/zenodo.24232945 (partial Lean results on families `{1,2,3,b}` and `{1,2,3,4s}`; stated in the record to be produced by an AI system, not refereed); Google DeepMind `formal-conjectures` (statement only).
+
+## Citation and licence
+
+CC-BY-4.0, author Vico Bonfioli. Any reuse of this repository or of part of it, including the Lean code and
+adaptations or ports of it, requires attribution in the form given in [`NOTICE.md`](NOTICE.md):
+
+> Vico Bonfioli, *The four-speed lonely runner spectrum below 1/4: a kernel-checked formalization*, Zenodo, https://doi.org/10.5281/zenodo.24357909. Source: https://github.com/ElVec1o/lonely-runner-four-speed.
+
+Anyone who uses or reproves a result stated here is asked to cite it in the same form.
